@@ -1,0 +1,3 @@
+model\StudentDetail.class
+com\springREST\springCRUD\App.class
+controller\StudentController.class
